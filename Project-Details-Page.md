@@ -25,7 +25,7 @@ This will allow you to easily search and view a brief description of a movie to 
 
 ## 5. Rough task list
 
-### Mockup (Step 1)
+### Mockup
 Basic wireframe
 * Website structure (e.g. search page, results page, past searches etc)
 * Basic layout of each page search section, navigation
