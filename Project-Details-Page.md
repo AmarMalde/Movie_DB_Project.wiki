@@ -21,6 +21,8 @@ This will allow you to easily search and view a brief description of a movie to 
 
 ## 4. Mockup/wireframe
 
+![initial wireframe](https://github.com/AmarMalde/Movie_DB_Project/blob/8aa7bfe837647bf98a3d2a87cbfd276b7f6d1fad/wireframe.PNG)
+
 ## 5. Rough task list
 
 ### Mockup (Step 1)
