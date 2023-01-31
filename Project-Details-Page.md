@@ -25,11 +25,11 @@ This will allow you to easily search and view a brief description of a movie to 
 
 ### Mockup (Step 1)
 Basic wireframe
-* -Website structure (e.g. search page, results page, past searches etc)
-* -Basic layout of each page search section, navigation
-* *    -Search screen should be basic
-* *    -results screen should be a separate html page 
-* -Website visuals (styles, colors, images etc.)
+* Website structure (e.g. search page, results page, past searches etc)
+* Basic layout of each page search section, navigation
+* * Search screen should be basic
+* * results screen should be a separate html page 
+* Website visuals (styles, colors, images etc.)
 
 ### Create HTML and CSS based off the mockup
 
