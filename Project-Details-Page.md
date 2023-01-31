@@ -4,13 +4,13 @@
    - Movie DB
 
 ## 2. Team Members
-   1.Amar Malde
-   2.Ahmet Karaca
-   3.Andrei Gloria
-   4.Ahmed Sharif Mahamed
+1. Amar Malde
+1. Ahmet Karaca
+1. Andrei Gloria
+1. Ahmed Sharif Mahamed
 
 ## 3. Brief description with user story
-   Website will allow you to input queries such as actor's, genre's, rating etc. and return 1 or more movies for you to watch. It will also have a trailer and poster for each movie
+Website will allow you to input queries such as actor's, genre's, rating etc. and return 1 or more movies for you to watch. It will also have a trailer and poster for each movie
 
 ### Who Is Your Audience?
 Anyone who watches movies
@@ -25,17 +25,17 @@ This will allow you to easily search and view a brief description of a movie to 
 
 ### Mockup (Step 1)
 Basic wireframe
--Website structure (e.g. search page, results page, past searches etc)
--Basic layout of each page search section, navigation
-   -Search screen should be basic
-   -results screen should be a separate html page 
--Website visuals (styles, colors, images etc.)
+* -Website structure (e.g. search page, results page, past searches etc)
+* -Basic layout of each page search section, navigation
+* *    -Search screen should be basic
+* *    -results screen should be a separate html page 
+* -Website visuals (styles, colors, images etc.)
 
 ### Create HTML and CSS based off the mockup
 
 ### Javascript
-Get the movie API to return results with criteria's
-Get the youtube API to work for trailers
+* Get the movie API to return results with criteria's
+* Get the youtube API to work for trailers
 
 
 
